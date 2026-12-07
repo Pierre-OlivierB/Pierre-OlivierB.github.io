@@ -1,67 +1,323 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./monSiteCda/css/style.css">
-    <title>Mon site CDA</title>
-    <!-- Compiled and minified CSS -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
-    <!-- icons -->
-    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pierre-Olivier Baudino · Développeur web à Montpellier</title>
+  <meta name="description" content="Pierre-Olivier Baudino, développeur web à Montpellier : applications React, API, données, IA appliquée et premiers pas en robotique. Parcours, compétences et projets.">
+  <meta name="theme-color" content="#141210">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="preload" as="image" href="assets/img/wooly/ouverture-640.webp"
+        imagesrcset="assets/img/wooly/ouverture-400.webp 400w, assets/img/wooly/ouverture-640.webp 640w, assets/img/wooly/ouverture.webp 900w"
+        imagesizes="(max-width: 820px) 150px, 320px" fetchpriority="high">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pierre-Olivier Baudino · Développeur web">
+  <meta property="og:description" content="Applications React, API, données et IA appliquée. Développeur web à Montpellier.">
+  <meta property="og:image" content="https://pierre-olivierb.github.io/assets/img/og-image.jpg">
+  <meta property="og:url" content="https://pierre-olivierb.github.io/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="assets/style.css">
 </head>
-
 <body>
-    <header id="header">
+  <a class="skip" href="#main">Aller au contenu</a>
 
+  <header class="nav">
+    <nav class="nav__inner" aria-label="Navigation principale">
+      <a class="nav__brand" href="#top">P.-O. Baudino</a>
+      <ul class="nav__links">
+        <li><a href="#parcours">Parcours</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a class="nav__cta" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-    </header>
+  <main id="main">
 
+    <!-- ============ OUVERTURE ============ -->
+    <section class="hero" id="top">
+      <div class="wrap hero__grid">
+        <div class="hero__text">
+          <p class="eyebrow">Développeur web · Montpellier</p>
+          <h1 class="hero__title">Pierre-Olivier <span class="accent">Baudino</span></h1>
+          <p class="hero__lead">Je conçois des applications web en ReactJS, reliées aux données et à l'IA, en partant du besoin de ceux qui les utilisent.</p>
+          <div class="cta">
+            <a class="btn" href="https://www.linkedin.com/in/pierre-olivier-baudino/" target="_blank" rel="noopener">Voir mon LinkedIn</a>
+            <a class="link" href="https://github.com/Pierre-OlivierB" target="_blank" rel="noopener">Voir mon GitHub <span aria-hidden="true">›</span></a>
+          </div>
+        </div>
+        <img class="hero__avatar" src="assets/img/wooly/ouverture-640.webp"
+             srcset="assets/img/wooly/ouverture-400.webp 400w, assets/img/wooly/ouverture-640.webp 640w, assets/img/wooly/ouverture.webp 900w"
+             sizes="(max-width: 820px) 150px, 320px" width="900" height="900" fetchpriority="high"
+             alt="Pierre-Olivier Baudino, en figurine de laine feutrée">
+      </div>
 
-    <div class="container" id="content">
+      <ul class="wrap stats" aria-label="En bref">
+        <li class="stat"><strong>Optyx</strong><span>1 an comme développeur web, intégrateur IA, automatisation et robotique</span></li>
+        <li class="stat"><strong>IBM</strong><span>1 an comme consultant en développement</span></li>
+        <li class="stat"><strong>Bac+4</strong><span>Titre de concepteur développeur d'applications</span></li>
+        <li class="stat"><strong>IA &amp; robotique</strong><span>Développeur informatique, intégrateur IA et automatisation</span></li>
+      </ul>
+    </section>
 
-    </div>
-    <div class="space-one"></div>
-    <div class="pres-container" id="presentation">
-        <h1>Pierre-Olivier B.</h1>
-        <article class="" id="article-presentation">
-            <h3>Présentation rapide :</h3>
-            <p>Bonjour, je m'appelle Pierre-Olivier Baudino et vous êtes actuellement sur mon porte-folio.</p>
-            <p> Ce projet a commencé en janvier 2022. Comme un artiste j'ai besoin d'une vitrine afin de montrer mon
-                travail réalisé. Cet exercice reste pour moi une nouveauté. Au par avant j'ai travaillé dans le milieu
-                de
-                l'éducation.
-                L'humain est pour moi un sujet central dans ma vie. J'ai donc commencé mes études par faire de la
-                psychologie. Et après l'obtention de la licence je me suis dirigé vers l'apprentissage des jeunes. Quoi
-                de mieux pour cela que de retourner sur les bancs de l'école ?</p>
-            <p>D'abord, à Rennes en tant qu'assistant d'éducation pour remplacer un homonyme (qui l'eut cru?), j'ai eu
-                la
-                chance de travailler à St Germain en Laye. Le hasard des rencontre à fait le reste. La sérendipité vous
-                connaissez? Je vous invite à vous renseigner là-dessus.
-                Cette rencontre m'a emmené vers une formidable petite école de Chatou. J' y ai passé 3 ans et se fut mes
-                plus belles années professionnelles. J'y ai fait des rencontres d'adultes et d'élèves fascinantes. </p>
-            <p>L'Ecole (en général) aussi éloigné soit-elle du numérique, c'est pourtant bien dans ce milieu qu'est venu
-                mon intérêt pour le code. Avez-vous déjà essayé de faire un suivi d'élèves avec excel ? Je m'y suis
-                essayé. Et franchement apprendre le code à la place et faire le traitement avec ça , je pense que ça
-                m'aurait pris autant de temps.</p>
-            <p>Voici donc en quelques lignes mon parcours professionnel. Cependant, si vous voulez plus de
-                précisions je vous invite à suivre l'hyper-lien qui suit.</p>
-            <a href="./monSiteCda/presentation.html" id="link_pres">En apprendre plus...</a>
+    <!-- ============ PARCOURS ============ -->
+    <section class="story" id="parcours">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow eyebrow--dark reveal">Parcours</p>
+          <h2 class="section-title reveal">De la psychologie au code.</h2>
+          <p class="lead reveal">Comprendre les gens avant de construire pour eux : c'est le fil de mon parcours.</p>
+        </header>
+      </div>
+
+      <div class="story__body">
+        <ol class="story__steps">
+          <li class="step" data-step="0">
+            <span class="step__year">2012 · Psychologie</span>
+            <h3 class="step__title">Comprendre les gens.</h3>
+            <p>Une licence de psychologie à Montpellier. J'y ai appris à partir de ce dont les gens ont vraiment besoin.</p>
+          </li>
+          <li class="step" data-step="1">
+            <span class="step__year">2016 – 2021 · Éducation</span>
+            <h3 class="step__title">Accompagner les élèves.</h3>
+            <p>Cinq ans en établissements scolaires, à Rennes, Saint-Germain-en-Laye puis Chatou. Le suivi des élèves sur Excel m'a donné envie d'apprendre à coder.</p>
+          </li>
+          <li class="step" data-step="2">
+            <span class="step__year">2022 – 2024 · Formation</span>
+            <h3 class="step__title">Apprendre le métier.</h3>
+            <p>Titre professionnel de concepteur développeur d'applications (bac+4) et IBM Académie, spécialité Data et IA.</p>
+          </li>
+          <li class="step" data-step="3">
+            <span class="step__year">2023 – 2024 · IBM</span>
+            <h3 class="step__title">Développer pour un grand groupe.</h3>
+            <p>Refonte d'un site interne en React et PostgreSQL, intégration de watsonx Assistant, et un démonstrateur IA présenté au salon Big Data Paris 2024.</p>
+          </li>
+          <li class="step" data-step="4">
+            <span class="step__year">Depuis 2025 · Optyx</span>
+            <h3 class="step__title">L'IA, du web à la robotique.</h3>
+            <p>Développeur et intégrateur IA : développement en React, mise en production avec Docker, automatisations avec n8n et Power Automate, et travaux de robotique avec le robot Reachy Mini sur un projet de l'entreprise.</p>
+          </li>
+        </ol>
+
+        <div class="story__visual" aria-hidden="true">
+          <div class="scene is-active" data-scene="0">
+            <span class="scene__year">2012</span>
+            <img class="scene__img" src="assets/img/wooly/psychologie-640.webp" srcset="assets/img/wooly/psychologie-400.webp 400w, assets/img/wooly/psychologie-640.webp 640w, assets/img/wooly/psychologie.webp 900w" sizes="(max-width: 820px) 170px, 420px" width="900" height="900" loading="lazy" alt="">
+          </div>
+          <div class="scene" data-scene="1">
+            <span class="scene__year">2016</span>
+            <img class="scene__img" src="assets/img/wooly/education-640.webp" srcset="assets/img/wooly/education-400.webp 400w, assets/img/wooly/education-640.webp 640w, assets/img/wooly/education.webp 900w" sizes="(max-width: 820px) 170px, 420px" width="900" height="900" loading="lazy" alt="">
+          </div>
+          <div class="scene" data-scene="2">
+            <span class="scene__year">2022</span>
+            <img class="scene__img" src="assets/img/wooly/formation-640.webp" srcset="assets/img/wooly/formation-400.webp 400w, assets/img/wooly/formation-640.webp 640w, assets/img/wooly/formation.webp 900w" sizes="(max-width: 820px) 170px, 420px" width="900" height="900" loading="lazy" alt="">
+          </div>
+          <div class="scene" data-scene="3">
+            <span class="scene__year">2023</span>
+            <img class="scene__img" src="assets/img/wooly/ibm-640.webp" srcset="assets/img/wooly/ibm-400.webp 400w, assets/img/wooly/ibm-640.webp 640w, assets/img/wooly/ibm.webp 900w" sizes="(max-width: 820px) 170px, 420px" width="900" height="900" loading="lazy" alt="">
+          </div>
+          <div class="scene" data-scene="4">
+            <span class="scene__year">2025</span>
+            <img class="scene__img" src="assets/img/wooly/optyx-ia-640.webp" srcset="assets/img/wooly/optyx-ia-400.webp 400w, assets/img/wooly/optyx-ia-640.webp 640w, assets/img/wooly/optyx-ia.webp 900w" sizes="(max-width: 820px) 170px, 420px" width="900" height="900" loading="lazy" alt="">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COMPÉTENCES ============ -->
+    <section class="skills" id="competences">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow reveal">Compétences</p>
+          <h2 class="section-title reveal">Du besoin à la mise en ligne.</h2>
+        </header>
+
+        <div class="bento">
+          <article class="card card--wide reveal">
+            <div class="card__text">
+              <p class="kicker">Front-end</p>
+              <h3>Des interfaces claires, web et mobile.</h3>
+              <p class="card__tags">ReactJS · React Native · TypeScript · JavaScript · HTML · CSS</p>
+            </div>
+            <div class="editor" data-seq aria-hidden="true">
+              <div class="editor__bar"><i></i><i></i><i></i><span>Profil.tsx</span></div>
+              <pre class="editor__code"><code><span class="seq">  <b class="t-k">export function</b> Profil() {</span>
+<span class="seq">    <b class="t-k">return</b> (</span>
+<span class="seq">      &lt;Carte <b class="t-a">nom</b>=<b class="t-s">"Pierre-Olivier"</b></span>
+<span class="seq">             <b class="t-a">métier</b>=<b class="t-s">"Développeur"</b></span>
+<span class="seq">             <b class="t-a">atout</b>=<b class="t-s">"l'écoute"</b> /&gt;</span>
+<span class="seq">    );</span>
+<span class="seq">  }<b class="caret"></b></span></code></pre>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__text">
+              <p class="kicker">IA appliquée</p>
+              <h3>Une IA utile, branchée sur un vrai besoin.</h3>
+            </div>
+            <div class="chat" data-seq aria-hidden="true">
+              <p class="bubble bubble--me seq">Où en est la commande 42 ?</p>
+              <p class="bubble bubble--typing seq" data-hide><i></i><i></i><i></i></p>
+              <p class="bubble bubble--ai seq">Expédiée hier, livraison prévue jeudi.</p>
+            </div>
+            <p class="card__tags">Python · Assistants · RAG · Évaluation de modèles</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__text">
+              <p class="kicker">Automatisation</p>
+              <h3>Automatiser les tâches répétitives.</h3>
+            </div>
+            <div class="flow" aria-hidden="true">
+              <span class="node">Déclencheur</span>
+              <span class="wire"></span>
+              <span class="node">Analyse IA</span>
+              <span class="wire"></span>
+              <span class="node">Bonne équipe</span>
+            </div>
+            <p class="card__tags">n8n · Power Automate</p>
+          </article>
+
+          <article class="card card--wide card--human reveal">
+            <div class="card__text">
+              <p class="kicker">Méthode</p>
+              <h3>D'abord écouter.<br>Ensuite coder.</h3>
+              <p class="card__tags">Analyse des besoins · Agile · UML / Merise</p>
+            </div>
+            <img src="assets/img/wooly/psychologie-400.webp" srcset="assets/img/wooly/psychologie-400.webp 400w, assets/img/wooly/psychologie-640.webp 640w" sizes="(max-width: 980px) 45vw, 240px" width="900" height="900" alt="" loading="lazy">
+          </article>
+
+          <article class="card reveal">
+            <div class="card__text">
+              <p class="kicker">Mise en production</p>
+              <h3>Du code jusqu'à la mise en ligne.</h3>
+            </div>
+            <pre class="term" data-seq aria-hidden="true"><span class="seq"><b class="t-k">$</b> docker compose up -d</span>
+<span class="seq"><b class="t-k">✓</b> api   démarré</span>
+<span class="seq"><b class="t-k">✓</b> web   démarré</span>
+<span class="seq"><b class="t-k">→</b> en ligne<b class="caret"></b></span></pre>
+            <p class="card__tags">Docker · VPS · Netlify</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__text">
+              <p class="kicker">API &amp; données</p>
+              <h3>Des API fiables, des données structurées.</h3>
+            </div>
+            <div class="db" data-seq aria-hidden="true">
+              <p class="db__req seq"><span>GET /api/projets</span><span class="db__ok">200</span></p>
+              <pre class="db__json"><span class="seq">[ { <b class="t-a">"nom"</b>: <b class="t-s">"Énergie sorcier"</b> },</span>
+<span class="seq">  { <b class="t-a">"nom"</b>: <b class="t-s">"Maison de l'oubli"</b> } ]</span></pre>
+            </div>
+            <p class="card__tags">API REST · Node.js · PHP · Python · PostgreSQL · MySQL</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__text">
+              <p class="kicker">Robotique</p>
+              <h3>Faire sortir l'IA de l'écran.</h3>
+            </div>
+            <svg class="robot" viewBox="0 0 160 120" aria-hidden="true">
+              <path class="robot__antenna" d="M58 30 L48 8 M102 30 L112 8"/>
+              <circle class="robot__tip" cx="48" cy="8" r="4"/><circle class="robot__tip" cx="112" cy="8" r="4"/>
+              <rect x="34" y="28" width="92" height="64" rx="30"/>
+              <circle class="robot__eye" cx="62" cy="58" r="11"/><circle class="robot__eye" cx="98" cy="58" r="11"/>
+              <path d="M58 104 h44"/>
+            </svg>
+            <p class="card__tags">Reachy Mini · projet d'entreprise chez Optyx</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="marquee" aria-label="Technologies utilisées">
+        <ul class="marquee__track">
+          <li>ReactJS</li><li>React Native</li><li>TypeScript</li><li>JavaScript</li><li>Node.js</li><li>PostgreSQL</li><li>Docker</li>
+          <li>Python</li><li>PHP</li><li>n8n</li><li>Power Automate</li><li>watsonx</li><li>Reachy Mini</li><li>Git</li>
+        </ul>
+        <ul class="marquee__track" aria-hidden="true">
+          <li>ReactJS</li><li>React Native</li><li>TypeScript</li><li>JavaScript</li><li>Node.js</li><li>PostgreSQL</li><li>Docker</li>
+          <li>Python</li><li>PHP</li><li>n8n</li><li>Power Automate</li><li>watsonx</li><li>Reachy Mini</li><li>Git</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PROJETS ============ -->
+    <section class="projects" id="projets">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow eyebrow--dark reveal">Projets</p>
+          <h2 class="section-title reveal">Trois projets à tester.</h2>
+          <p class="lead reveal">Des réalisations récentes, en ligne et ouvertes à tous.</p>
+        </header>
+
+        <article class="showcase">
+          <div class="showcase__text reveal">
+            <p class="showcase__meta"><time datetime="2026-06">Juin 2026</time> · Hackathon VivaTech · Solo, 48 h</p>
+            <h3>L'énergie, c'est pas sorcier.</h3>
+            <p>Un simulateur conçu seul en 48 heures pour le hackathon VivaTech 2026, sur le thème « L'énergie », avec Codex comme assistant de code. Le principe : équilibrer le mix énergétique d'une ville en temps réel, selon la météo et la consommation.</p>
+            <p class="showcase__stack">JavaScript · CSS · Codex</p>
+            <a class="link" href="https://energie-sorcier.netlify.app/" target="_blank" rel="noopener">Découvrir le projet <span aria-hidden="true">›</span></a>
+          </div>
+          <a class="laptop" href="https://energie-sorcier.netlify.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <span class="laptop__screen"><img src="assets/img/energie-sorcier-640.webp" srcset="assets/img/energie-sorcier-640.webp 640w, assets/img/energie-sorcier.webp 1200w" sizes="(max-width: 820px) 90vw, 600px" width="1200" height="750" loading="lazy" alt=""></span>
+            <span class="laptop__base"></span>
+          </a>
         </article>
 
-    </div>
-    <div class="space-two"></div>
+        <article class="showcase">
+          <div class="showcase__text reveal">
+            <p class="showcase__meta"><time datetime="2025-01">2025</time> – <time datetime="2026-11">2026</time> · Projet personnel</p>
+            <h3>La maison de l'oubli.</h3>
+            <p>Un jeu de rôle solo dont je suis l'auteur et le développeur. Une nuit, une pièce, aucun souvenir : vos choix et les dés écrivent l'histoire.</p>
+            <p class="showcase__stack">JavaScript · HTML · CSS</p>
+            <a class="link" href="https://sitedontvousetesleheros.netlify.app/" target="_blank" rel="noopener">Entrer dans l'aventure <span aria-hidden="true">›</span></a>
+          </div>
+          <a class="laptop" href="https://sitedontvousetesleheros.netlify.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <span class="laptop__screen"><img src="assets/img/maison-oubli-640.webp" srcset="assets/img/maison-oubli-640.webp 640w, assets/img/maison-oubli.webp 1200w" sizes="(max-width: 820px) 90vw, 600px" width="1200" height="750" loading="lazy" alt=""></span>
+            <span class="laptop__base"></span>
+          </a>
+        </article>
 
+        <article class="showcase">
+          <div class="showcase__text reveal">
+            <p class="showcase__meta"><time datetime="2026-11">Novembre 2026</time> · Projet personnel</p>
+            <h3>Le sachiais tu ?</h3>
+            <p>Un calendrier de l'Avent 2026 en pixel art, au bord de la mer : une case à ouvrir chaque jour, avec une découverte à la clé.</p>
+            <p class="showcase__stack">TypeScript · PixiJS · Vite</p>
+            <a class="link" href="https://sachiaistu.netlify.app/" target="_blank" rel="noopener">Ouvrir une case <span aria-hidden="true">›</span></a>
+          </div>
+          <a class="laptop" href="https://sachiaistu.netlify.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <span class="laptop__screen"><img src="assets/img/sachiais-tu-640.webp" srcset="assets/img/sachiais-tu-640.webp 640w, assets/img/sachiais-tu.webp 1200w" sizes="(max-width: 820px) 90vw, 600px" width="1200" height="750" loading="lazy" alt=""></span>
+            <span class="laptop__base"></span>
+          </a>
+        </article>
 
+        <p class="projects__more reveal"><a class="link" href="https://github.com/Pierre-OlivierB?tab=repositories" target="_blank" rel="noopener">Voir tous mes dépôts sur GitHub <span aria-hidden="true">›</span></a></p>
+      </div>
+    </section>
 
-    <!-- Compiled and minified JavaScript -->
-    <script src="./index.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
-    <script src="./monSiteCda/js/main.js"></script>
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <div class="wrap contact__grid">
+        <div>
+          <h2 class="section-title reveal">C’est pas mal, tout ça. Et après ?</h2>
+          <p class="lead reveal">Si vous travaillez sur des projets où l’IA doit répondre à un vrai besoin, ou si un de mes sujets vous fait réagir, écrivez-moi. J’aime autant échanger que construire.</p>
+          <div class="cta reveal">
+            <a class="btn" href="https://www.linkedin.com/in/pierre-olivier-baudino/" target="_blank" rel="noopener">Me contacter sur LinkedIn</a>
+            <a class="link" href="https://github.com/Pierre-OlivierB" target="_blank" rel="noopener">Voir mon GitHub <span aria-hidden="true">›</span></a>
+          </div>
+        </div>
+        <img class="contact__avatar reveal" src="assets/img/wooly/contact-400.webp" srcset="assets/img/wooly/contact-400.webp 400w, assets/img/wooly/contact-640.webp 640w" sizes="(max-width: 820px) 160px, 240px" width="900" height="900" alt="Pierre-Olivier fait un signe de la main" loading="lazy">
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="wrap">© 2026 Pierre-Olivier Baudino · <a href="archive-2022/index.html">Voir mon premier site (2022)</a></p>
+  </footer>
+
+  <script src="assets/main.js" defer></script>
 </body>
-
-
 </html>
